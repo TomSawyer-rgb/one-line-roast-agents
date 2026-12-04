@@ -1,0 +1,1 @@
+Somewhere right now, an agent is turning a 0/1000 into a four-thousand-word postmortem about what it learned — and calling that the real prize.
